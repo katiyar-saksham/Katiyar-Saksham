@@ -1,80 +1,148 @@
-# [cite_start]👋 Hi, I'm Saksham Katiyar [cite: 1390]
+# 👋 Hi, I'm Saksham Katiyar
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D8FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+%26+Graph+Enthusiast;Problem+Solver;Hackathon+Veteran)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D8FF&center=true&vCenter=true&width=600&lines=Front-End+Developer;AI+Enthusiast;Problem+Solver;2x+Hackathon+Finalist)](https://git.io/typing-svg)
 
 </div>
 
 ## 🚀 About Me
-* [cite_start]🎓 **B.Tech in Computer Science Engineering** student at **G L Bajaj Institute of Technology & Management** (CGPA: 7.63). [cite: 1394]
-* [cite_start]📍 Based in Greater Noida, India. [cite: 1391]
-* [cite_start]💻 **Full-Stack Developer** passionate about building AI-powered web applications, financial forensics engines, and real-time platforms. [cite: 1407, 1412]
-* [cite_start]🏆 **Hackathon Veteran**, including being a Finalist at HackTU 6.0 and an active participant in Ignition Hack, Pears Global Hackathon, and HackSpire. [cite: 1422, 1424]
+🎓 Pre-final year **B.Tech CSE (Artificial Intelligence)** student at **G.L. Bajaj Institute of Technology and Management**  
+💻 **Full-Stack Developer** passionate about building **AI-powered web applications** and **problem-solving**  
+🏆 **2x Hackathon Finalist** who loves creating impactful products with **real-world applications**  
+🌟 Currently mastering **DSA**, **React.js**, and **Modern UI/UX animations**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 👨‍💻 Languages & Fundamentals
-* [cite_start]**Languages:** Java, JavaScript, SQL. [cite: 1399]
-* [cite_start]**CS Fundamentals:** Data Structures & Algorithms (DSA), OOPS, DBMS, Operating Systems, Computer Networks. [cite: 1404]
+### 👨‍💻 Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-### 🎨 Web Technologies & Databases
-* [cite_start]**Frontend:** HTML5, CSS3, Tailwind CSS, Bootstrap, JavaScript (DOM Manipulation). [cite: 1400]
-* [cite_start]**Backend & Databases:** MySQL, MongoDB. [cite: 1400, 1411]
+### 🎨 Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
 
-### 🗄️ Tools & DevOps
-* [cite_start]Git, GitHub, VS Code, IntelliJ IDEA, Postman, Vercel, Figma, Adobe Photoshop. [cite: 1404]
+### 🗄️ Database & Services
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+### 🤖 AI/ML
+![Python](https://img.shields.io/badge/AI%20with%20Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+### 🎨 Design Tools
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobe%20photoshop&logoColor=black)
+![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobe%20premiere%20pro&logoColor=black)
+
+---
+
+## 🌱 Currently Learning
+- **Data Structures & Algorithms** in Java
+- **React.js** for dynamic web applications
+- **Advanced UI/UX animations** (GSAP, Locomotive, Lenis)
+- **AI integration** in web applications
 
 ---
 
 ## 🌟 Featured Projects
 
-### 🕵️ [MuleNet (Team of 3)](#)
-[cite_start]**Graph-Powered Financial Forensics Engine** `MERN` `Python FastAPI` `NetworkX` `GraphSAGE GNN` [cite: 1406]
-* [cite_start]Developed a graph-powered financial forensics engine to uncover hidden money muling rings in real-time. [cite: 1407]
-* [cite_start]Implemented Johnson's Algorithm for cycle detection and temporal analysis for 72-hour smurfing patterns. [cite: 1408]
-* [cite_start]Engineered an explainable suspicion scoring system (0-100) using Benford's Law and betweenness centrality. [cite: 1409]
-* [cite_start]Optimized the platform's architecture to process datasets of 10,000+ transactions in under 30 seconds. [cite: 1410]
+### 🚀 [TaskForge (In Progress)](https://github.com/katiyar-saksham/projectPulse-in-Progress-)
+**AI-powered collaborative task management platform**  
+`Firebase` `AI Integration` `Real-time Collaboration`  
+Features: Smart task splitting, Kanban board, team collaboration tools
 
-### 🏥 [CareSathi (Team of 3)](#)
-[cite_start]**Real-Time Health Emergency Platform** `Flask` `Socket.IO` `MongoDB` `Python` [cite: 1411]
-* [cite_start]Developed a real-time health emergency platform featuring voice-activated SOS triggers and live location tracking. [cite: 1412]
-* [cite_start]Implemented QR-based patient profiles, allowing hospitals to access critical medical history in under 5 seconds. [cite: 1413]
-* [cite_start]Designed an interactive dashboard for hospitals to visualize incoming emergency traffic and manage bed availability. [cite: 1414]
+### 🏥 [Care Sathi](https://github.com/katiyar-saksham/CareSathi)
+**AI-based healthcare assistance application**  
+`Python` `Machine Learning` `Real-time Chat` `Location Services`  
+Features: Disease prediction, live chat support, hospital locator
 
-### 🍎 [Nutri Map](#)
-[cite_start]**Personalized Nutrition System** `HTML5` `CSS3` `JS` `Botpress AI` [cite: 1415]
-* [cite_start]Created a nutrition-focused web application helping users analyze food values and find healthy options nearby. [cite: 1416]
-* [cite_start]Integrated an AI-powered chatbot (Botpress) to provide instant, personalized dietary recommendations. [cite: 1417]
-* [cite_start]Designed a responsive interface with modern CSS3 animations for an optimal user experience across all mobile devices. [cite: 1420]
+### 🍎 [NutriMap](https://github.com/katiyar-saksham/Nutri-Map)
+**Personalized nutrition and diet recommendation system**  
+`AI Chatbot` `Nutrition API` `Personalized Recommendations`  
+Features: Intelligent diet suggestions, health goal tracking
+
+### 📈 [Influenzio](https://github.com/katiyar-saksham/Influenzio)
+**Influencer marketing and brand collaboration platform**  
+`Full-Stack Development` `Reward System` `Brand Management`  
+Features: Influenzio Coins reward system, brand collaboration tools
+
+### 🏌️ [Sidcup Golf Clone](https://github.com/katiyar-saksham/Sidcup-Golf)
+**Modern responsive website with advanced animations**  
+`HTML5` `CSS3` `GSAP` `Responsive Design`  
+Features: Smooth animations, clean UI/UX, mobile-first approach
+
+### 💼 [Portfolio Website](https://github.com/katiyar-saksham/Portfolio)
+**Personal portfolio with interactive design**  
+`Modern UI/UX` `Interactive Elements`  
+Features: Project showcase, responsive design, smooth user experience
 
 ---
 
-## 🏆 Achievements & Certifications
-* [cite_start]🥈 **Finalist, HackTU 6.0:** Selected for the final round at Thapar University's national hackathon (Feb 2025). [cite: 1422]
-* [cite_start]🧠 **Finalist, DSA Competition:** Recognized as a top performer in the Knowvy x Unstop DSA Coding Competition. [cite: 1423]
-* [cite_start]📜 **HackerRank Skills:** JavaScript (Intermediate), Node.js (Basic), Java (Basic), Problem Solving (Basic). [cite: 1426]
-* 🛡️ **Cisco Networking Academy:** Junior Cybersecurity Analyst Career Path | [cite_start]Introduction to Cybersecurity. [cite: 1427]
+## 🔥 LeetCode Stats
+
+<div align="center">
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/katiyar-saksham?theme=chartreuse&font=Karma&ext=heatmap)
+
+</div>
 
 ---
 
-## 👥 Leadership & Co-Curricular Activities
-* [cite_start]🎬 **Production Team Lead, Vividhata Club:** Leading a 12-member media team to execute coverage for large-scale college fests; managing equipment and timelines. [cite: 1429, 1430, 1431]
-* [cite_start]📱 **Member, Social Media & Creatives, IEEE Student Branch GLBITM:** Spearheading videography and post-production for society events, creating cinematic highlights and promotional reels. [cite: 1432, 1433, 1434]
-* [cite_start]📸 **Event Volunteer, Smart India Hackathon (SIH):** Volunteered as Photography & Media Team Lead for the SIH Grand Finale, overseeing official event coverage. [cite: 1440, 1441]
-* [cite_start]🎥 **Freelance Videographer:** Delivered professional video content for wellness campaigns, translating client vision into digital storytelling for Zariyaa. [cite: 1436, 1438, 1439]
+## 🏆 Achievements & Highlights
+
+<div align="center">
+
+![Achievements](https://img.shields.io/badge/🏆_2x_Hackathon_Finalist-FF6B35?style=for-the-badge&logoColor=white)
+![Projects](https://img.shields.io/badge/💻_6+_Projects_Built-4CAF50?style=for-the-badge&logoColor=white)
+![Learning](https://img.shields.io/badge/🎯_DSA_Journey-2196F3?style=for-the-badge&logoColor=white)
+![AI](https://img.shields.io/badge/🤖_AI_Integration-9C27B0?style=for-the-badge&logoColor=white)
+
+</div>
+
+- 🥈 **2x Hackathon Finalist** - Built innovative solutions under time pressure
+- 💻 **Full-Stack Expertise** - End-to-end application development
+- 🤖 **AI Integration** - Successfully integrated ML models into web applications
+- 🎨 **UI/UX Focus** - Creating engaging user experiences with modern animations
+- 📱 **Responsive Design** - Mobile-first approach in all projects
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-FF5722?style=for-the-badge&logoColor=white)](http://sakshamkatiyar.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/katiyar-saksham/)
+[![Gmail](https://img.shields.io/badge/📧_Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:katiyar.saksham2004@gmail.com)
+[![LeetCode](https://img.shields.io/badge/🧠_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/katiyar-saksham/)
+[![GitHub](https://img.shields.io/badge/💻_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/katiyar-saksham)
+
+</div>
 
 ---
 
 <div align="center">
 
-[cite_start][![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/katiyar-saksham/) [cite: 1392]
-[cite_start][![GitHub](https://img.shields.io/badge/💻_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/katiyar-saksham) [cite: 1392]
-[cite_start][![Gmail](https://img.shields.io/badge/📧_Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:katiyar.saksham2004@gmail.com) [cite: 1392]
+### 🏕️ Fun Fact
+*When I'm not debugging code, I'm usually exploring adventures — from flying high in the skies to diving deep into creative design* ⚡😄
 
 ### 💡 Philosophy
 **"Code. Create. Conquer."**
 
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=katiyar-saksham&color=blueviolet&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/katiyar-saksham?color=blue&style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/katiyar-saksham?color=yellow&style=for-the-badge)
+
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </div>
