@@ -65,7 +65,6 @@ Final-year B.Tech Computer Science (AI) student at GL Bajaj Institute of Technol
 - Pessimistic locking in the booking workflow to prevent double-booking under concurrent reservation requests.
 - Razorpay (Test Mode) integration with server-side order creation and payment signature verification, plus booking lifecycle management with payment success and failure handling.
 - React frontend with authentication, an owner dashboard, and parking search and booking workflows.
-- Deployed on Vercel (frontend), Render (backend) and Aiven (MySQL).
 
 ### Library Management System
 
