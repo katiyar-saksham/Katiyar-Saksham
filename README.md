@@ -1,148 +1,79 @@
-# 👋 Hi, I'm Saksham Katiyar
+# Saksham Katiyar
 
-<div align="center">
+**Java Developer · Spring Boot | Final-year B.Tech CSE (AI) @ GL Bajaj | REST APIs & MySQL | 400+ LeetCode (Java)**
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D8FF&center=true&vCenter=true&width=600&lines=Front-End+Developer;AI+Enthusiast;Problem+Solver;2x+Hackathon+Finalist)](https://git.io/typing-svg)
+Final-year B.Tech Computer Science (AI) student at GL Bajaj Institute of Technology and Management, Greater Noida (batch of 2027). I build Java and Spring Boot applications backed by MySQL, with a focus on clean layered design and correct handling of concurrent requests.
 
-</div>
-
-## 🚀 About Me
-🎓 Pre-final year **B.Tech CSE (Artificial Intelligence)** student at **G.L. Bajaj Institute of Technology and Management**  
-💻 **Full-Stack Developer** passionate about building **AI-powered web applications** and **problem-solving**  
-🏆 **2x Hackathon Finalist** who loves creating impactful products with **real-world applications**  
-🌟 Currently mastering **DSA**, **React.js**, and **Modern UI/UX animations**
+Seeking Java developer opportunities (2027 batch).
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 👨‍💻 Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, SQL, JavaScript |
+| Backend | Spring Boot, JDBC, REST APIs |
+| Database | MySQL |
+| Frontend | React, Tailwind CSS, HTML, CSS |
+| Tools | Git, GitHub, Postman, IntelliJ IDEA, VS Code |
 
-### 🎨 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
-
-### 🗄️ Database & Services
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### 🤖 AI/ML
-![Python](https://img.shields.io/badge/AI%20with%20Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-### 🎨 Design Tools
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobe%20photoshop&logoColor=black)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobe%20premiere%20pro&logoColor=black)
+**Currently strengthening:** Spring Data JPA, Hibernate, Multithreading
 
 ---
 
-## 🌱 Currently Learning
-- **Data Structures & Algorithms** in Java
-- **React.js** for dynamic web applications
-- **Advanced UI/UX animations** (GSAP, Locomotive, Lenis)
-- **AI integration** in web applications
+## Selected Projects
+
+### UrbanPark: Peer-to-Peer Parking Slot Sharing Platform
+[Live Demo](https://urbanppark.vercel.app) · [Source Code](https://github.com/katiyar-saksham/parking-system)
+
+`Java` `Spring Boot` `MySQL` `React` `Vite` `Tailwind CSS` `Razorpay`
+
+- Full-stack parking marketplace where owners list time-based slots and visitors discover nearby spaces and book them, with RESTful APIs in a layered Spring Boot architecture.
+- Pessimistic locking in the booking workflow to prevent double-booking under concurrent reservation requests.
+- Razorpay (Test Mode) integration with server-side order creation and payment signature verification, plus booking lifecycle management with payment success and failure handling.
+- React frontend with authentication, an owner dashboard, and parking search and booking workflows.
+- Deployed on Vercel (frontend), Render (backend) and Aiven (MySQL).
+
+### Library Management System
+[Source Code](https://github.com/katiyar-saksham/library-management-system-backend)
+
+`Java` `JDBC` `MySQL` `Object-Oriented Design`
+
+- Backend application in Core Java, JDBC and MySQL, structured as DAO, Service and Model layers.
+- Book inventory control, member management, issue/return workflows and automated fine calculation.
+- JDBC `PreparedStatement`s, database transactions and custom exception handling.
+
+### MuleNet: Financial Forensics Platform
+[Source Code](https://github.com/iamanshkumar/mulenet)
+
+`React` `Cytoscape.js` `Tailwind CSS`
+
+- Graph-based platform for detecting suspicious transaction patterns and money-mule networks. Team of 3, built for RIFT 2026 (Graph Theory / Financial Crime Detection track).
+- My contribution: frontend engineering, UI/UX design, Cytoscape.js graph visualization and analytics views.
 
 ---
 
-## 🌟 Featured Projects
+## Problem Solving
 
-### 🚀 [TaskForge (In Progress)](https://github.com/katiyar-saksham/projectPulse-in-Progress-)
-**AI-powered collaborative task management platform**  
-`Firebase` `AI Integration` `Real-time Collaboration`  
-Features: Smart task splitting, Kanban board, team collaboration tools
-
-### 🏥 [Care Sathi](https://github.com/katiyar-saksham/CareSathi)
-**AI-based healthcare assistance application**  
-`Python` `Machine Learning` `Real-time Chat` `Location Services`  
-Features: Disease prediction, live chat support, hospital locator
-
-### 🍎 [NutriMap](https://github.com/katiyar-saksham/Nutri-Map)
-**Personalized nutrition and diet recommendation system**  
-`AI Chatbot` `Nutrition API` `Personalized Recommendations`  
-Features: Intelligent diet suggestions, health goal tracking
-
-### 📈 [Influenzio](https://github.com/katiyar-saksham/Influenzio)
-**Influencer marketing and brand collaboration platform**  
-`Full-Stack Development` `Reward System` `Brand Management`  
-Features: Influenzio Coins reward system, brand collaboration tools
-
-### 🏌️ [Sidcup Golf Clone](https://github.com/katiyar-saksham/Sidcup-Golf)
-**Modern responsive website with advanced animations**  
-`HTML5` `CSS3` `GSAP` `Responsive Design`  
-Features: Smooth animations, clean UI/UX, mobile-first approach
-
-### 💼 [Portfolio Website](https://github.com/katiyar-saksham/Portfolio)
-**Personal portfolio with interactive design**  
-`Modern UI/UX` `Interactive Elements`  
-Features: Project showcase, responsive design, smooth user experience
+- 400+ problems solved on [LeetCode](https://leetcode.com/u/katiyar-saksham/) using Java
+- Solutions and practice code: [DSA repository](https://github.com/katiyar-saksham/DSA)
 
 ---
 
-## 🔥 LeetCode Stats
+## Education and Certifications
 
-<div align="center">
+- **B.Tech, Computer Science Engineering (AI):** GL Bajaj Institute of Technology and Management, Greater Noida (2023 to 2027)
+- **HackerRank:** Java (Intermediate) Certificate
+- **IBM SkillsBuild:** Web Development Fundamentals
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/katiyar-saksham?theme=chartreuse&font=Karma&ext=heatmap)
+## Co-curricular
 
-</div>
-
----
-
-## 🏆 Achievements & Highlights
-
-<div align="center">
-
-![Achievements](https://img.shields.io/badge/🏆_2x_Hackathon_Finalist-FF6B35?style=for-the-badge&logoColor=white)
-![Projects](https://img.shields.io/badge/💻_6+_Projects_Built-4CAF50?style=for-the-badge&logoColor=white)
-![Learning](https://img.shields.io/badge/🎯_DSA_Journey-2196F3?style=for-the-badge&logoColor=white)
-![AI](https://img.shields.io/badge/🤖_AI_Integration-9C27B0?style=for-the-badge&logoColor=white)
-
-</div>
-
-- 🥈 **2x Hackathon Finalist** - Built innovative solutions under time pressure
-- 💻 **Full-Stack Expertise** - End-to-end application development
-- 🤖 **AI Integration** - Successfully integrated ML models into web applications
-- 🎨 **UI/UX Focus** - Creating engaging user experiences with modern animations
-- 📱 **Responsive Design** - Mobile-first approach in all projects
+- **HackTU 6.0 Finalist:** Thapar Institute of Engineering and Technology (Feb 2025)
+- **Production Team Lead, Vividhata Club:** led a 12-member team for department event coverage
 
 ---
 
-## 🌐 Connect With Me
+## Contact
 
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-FF5722?style=for-the-badge&logoColor=white)](http://sakshamkatiyar.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/katiyar-saksham/)
-[![Gmail](https://img.shields.io/badge/📧_Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:katiyar.saksham2004@gmail.com)
-[![LeetCode](https://img.shields.io/badge/🧠_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/katiyar-saksham/)
-[![GitHub](https://img.shields.io/badge/💻_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/katiyar-saksham)
-
-</div>
-
----
-
-<div align="center">
-
-### 🏕️ Fun Fact
-*When I'm not debugging code, I'm usually exploring adventures — from flying high in the skies to diving deep into creative design* ⚡😄
-
-### 💡 Philosophy
-**"Code. Create. Conquer."**
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=katiyar-saksham&color=blueviolet&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/katiyar-saksham?color=blue&style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/katiyar-saksham?color=yellow&style=for-the-badge)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</div>
+[Email](mailto:katiyar.saksham2004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/katiyar-saksham/) · [LeetCode](https://leetcode.com/u/katiyar-saksham/) · [Portfolio](https://sakshamkatiyar.vercel.app) · [Resume](https://drive.google.com/file/d/1KsRtHQM6rU0kOlYvlEU2BulSJkr6mzNX/view?usp=sharing)
